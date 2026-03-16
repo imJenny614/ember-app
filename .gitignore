@@ -1,0 +1,17 @@
+# Backend
+backend/node_modules/
+backend/dist/
+backend/.env
+
+# iOS
+ios/Ember/Ember.xcodeproj/xcuserdata/
+ios/Ember/Ember.xcodeproj/project.xcworkspace/xcuserdata/
+ios/**/*.xcworkspace/xcuserdata/
+ios/DerivedData/
+*.xcuserstate
+
+# General
+.DS_Store
+*.env
+*.env.local
+/tmp/ember-uploads/
